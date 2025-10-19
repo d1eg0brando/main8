@@ -4,4 +4,11 @@
 using namespace std;
 
 
-int main() { return 0; }
+int main()
+{
+
+    cout << "Hellow world";
+
+
+    return 0;
+}
